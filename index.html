@@ -1,0 +1,80 @@
+============================================================
+SITE MEMÓRIAS — COMO USAR
+============================================================
+
+ESTRUTURA DA PASTA
+------------------
+site-memorias/
+├── index.html         ← O SITE. Abra este arquivo no navegador.
+├── COMO-USAR.txt      ← Este arquivo.
+└── midias/            ← Pasta com fotos, vídeos e áudios.
+    ├── narracao.mp3   ← Áudio da narração (ElevenLabs)
+    ├── piano.mp3      ← (não existe ainda — ver abaixo)
+    ├── foto-01.jpg até foto-08.png
+    └── video-01.mp4 até video-06.mp4
+
+
+COMO ABRIR O SITE
+-----------------
+1. Descompacte a pasta site-memorias inteira (se baixou em zip).
+2. Entre na pasta site-memorias.
+3. Clique duas vezes no arquivo "index.html".
+4. Ele vai abrir no seu navegador (Chrome, Edge, Safari, Firefox).
+5. Aperte F11 para tela cheia (no PC) — fica mais cinematográfico.
+
+No celular: o ideal é hospedar online (próximo passo).
+Mas você pode mover a pasta para o celular e abrir no
+navegador também — funciona, só fica mais chato de mover.
+
+
+COMO ADICIONAR A MÚSICA DE PIANO DE FUNDO
+-----------------------------------------
+O site já está PRONTO para tocar um piano de fundo bem baixo
+durante a narração. Só falta o arquivo.
+
+1. Vá em: pixabay.com/music
+2. Pesquise: "soft piano", "emotional piano" ou "memory piano"
+3. Escolha uma trilha calma, em piano solo, sem batidas
+4. Baixe o arquivo .mp3 (botão "Download")
+5. Renomeie o arquivo para: piano.mp3
+6. Coloque dentro da pasta midias/
+7. Atualize a página (F5) — o piano já vai tocar baixinho
+
+(O Pixabay é grátis e não exige cadastro. Outras opções:
+bensound.com, freepd.com, ou a Biblioteca de Áudio do YouTube.)
+
+
+COMO TROCAR UMA FOTO OU VÍDEO
+-----------------------------
+1. Coloque a foto/vídeo nova na pasta midias/
+2. Renomeie ela com o MESMO NOME do arquivo antigo
+   (ex: foto-03.png ou video-02.mp4)
+3. Pronto. Não precisa mexer no código.
+
+
+COMO AJUSTAR O TEMPO DAS MEMÓRIAS
+---------------------------------
+O áudio tem 44 segundos. Cada memória aparece num
+momento específico. Se quiser ajustar:
+
+1. Abra o index.html no Bloco de Notas
+2. Procure a linha que começa com "const tempos="
+3. Você vai ver: [0, 7, 13, 16, 23, 33, 39]
+4. Esses são os segundos em que cada memória entra.
+   Mude os números conforme você ouve o áudio.
+
+
+PROBLEMAS COMUNS
+----------------
+• "O som não toca quando abro o site"
+  → Os navegadores exigem que você CLIQUE no botão
+    "Role para começar" para liberar o áudio. É lei,
+    não é defeito do site.
+
+• "Os vídeos não aparecem"
+  → A pasta midias/ tem que estar JUNTO do index.html.
+    Não separe.
+
+• "Tá tudo desorganizado"
+  → Talvez o navegador esteja com cache. Aperte
+    Ctrl+F5 (no PC) para forçar recarregar.
